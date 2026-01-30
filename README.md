@@ -1,2 +1,2 @@
-# https-nasseric.vercel.app
+# https//nasseric.vercel.app
 ربورت ذكاء صناعي 
